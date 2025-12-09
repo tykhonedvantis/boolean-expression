@@ -14,6 +14,9 @@ public class BooleanExpression {
      * без использования конструкций if-else</p>
      */
     public boolean booleanExpression(boolean a, boolean b, boolean c, boolean d) {
-        return false;
+        boolean odd = a ^ b ^ c ^ d; // for even number of parameters this is true for odd number of true, for odd parameters - even
+        boolean atLeastOne = a || b || c || d;
+        boolean all = a && b && c && d;
+        return !odd && atLeastOne && !all;
     }
 }
